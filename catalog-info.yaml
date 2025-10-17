@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: validated-1760729168
+  annotations:
+    github.com/project-slug: sf34gsd/validated-1760729168
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
